@@ -1,9 +1,9 @@
 Andromea is a fictious planet, inhabited by Andros. Andromea is A small planet, where just like at earth a global warming problem is lurking. The cause of this dissaster is the industrial revolution on this planet. During this revolution to much CO2 was put into the atmosphere. Andromea consists of 6 districts:
-*North Pole, almost no inhabitants
-*South Pole, almost no inhabitants
-*Big Eastern, Most inhabitants
-*Cold northern, low - medium inhabitant
-*Middle Sector, medium inhabitants
+* North Pole, almost no inhabitants
+* South Pole, almost no inhabitants
+* Big Eastern, Most inhabitants
+* Cold northern, low - medium inhabitant
+* Middle Sector, medium inhabitants
 * Divided west, medium-high inhabitants
 
 They are separated by sea and can be assumed islands on their own. Cooperation between sectors is harsh, but with in sectors they are unified. 
