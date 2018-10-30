@@ -1,0 +1,1 @@
+Here a simple model of the earth's temperature will be shown. 
