@@ -20,3 +20,11 @@ These are the initial sets of the world.
 * The thickness of the athmosphere is 0.1% of the radius of the world.
 * The athmosphere will be defided into an radius^3 amount of smaller evenly distributed volumes.
 * in each volume 300 parts of CO2 can be found at the inital start.
+* Global average temperature is 15 degrees at the start
+* (first draft) Temperature on Andromea is directly linked to CO2 particles
+* There is no delay in temperature rise
+* Temperature rises linear with CO2
+* CO2 emission into the world rises exponentianally the first 50 years
+* Each quarter year CO2 is added to the system
+* Over 50 years the temperature rises 0.5 degrees on Andromea
+* without CO2 the temperature on Andromea would be -30
