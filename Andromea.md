@@ -28,3 +28,4 @@ These are the initial sets of the world.
 * Each quarter year CO2 is added to the system
 * Over 50 years the temperature rises 0.5 degrees on Andromea
 * without CO2 the temperature on Andromea would be -30
+* After the 50 years CO2 concentration on Andromea rises like it does at that time (0.1334 CO2 parts per control volume per quarter)
