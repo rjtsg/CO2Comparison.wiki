@@ -13,3 +13,10 @@ Andromea is a perfect sphere, has a powerfull sun, thus has a athmosphere to kee
 Steps would be to make the world really small in the beginning and calculated volumes of the athmosphere. Numbers can be made up since it is fiction. Although it should mimic behaviors of out own planet. 
 
 The time the revolution started is 0 AR (after revolution). The average global temperature at that time was 15 degrees. The global CO2 levels were around 300 parts per volume. 
+
+# How the world is defined
+These are the initial sets of the world.
+* The radius of the world is 10.
+* The thickness of the athmosphere is 0.1% of the radius of the world.
+* The athmosphere will be defided into an radius^3 amount of smaller evenly distributed volumes.
+* in each volume 300 parts of CO2 can be found at the inital start.
