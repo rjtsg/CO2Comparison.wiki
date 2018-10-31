@@ -11,3 +11,5 @@ They are separated by sea and can be assumed islands on their own. Cooperation b
 Andromea is a perfect sphere, has a powerfull sun, thus has a athmosphere to keep the inhabitant alive. the atmosphere is relatively thin compared to the radius of the planet. For now Temperature rise is only correlated to CO2 rise, increasing the green house effect. 
 
 Steps would be to make the world really small in the beginning and calculated volumes of the athmosphere. Numbers can be made up since it is fiction. Although it should mimic behaviors of out own planet. 
+
+The time the revolution started is 0 AR (after revolution). The average global temperature at that time was 15 degrees. The global CO2 levels were around 300 parts per volume. 
